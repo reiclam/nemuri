@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nemuri.reiclam.com/sitemap.xml
